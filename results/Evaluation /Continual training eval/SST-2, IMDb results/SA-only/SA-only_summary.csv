@@ -1,0 +1,4 @@
+seed,path,sst2_acc,imdb_acc
+41,/kaggle/input/sa-seed41-continue/sa_only_seed_41_final/SA_A_1p25/model/final_model,0.9415137614678899,0.939
+42,/kaggle/input/sa-seed42-continue/sa_only_seed_42_final/SA_A_1p25/model/final_model,0.9392201834862385,0.94
+43,/kaggle/input/sa-seed43-continue/sa_only_seed_43_final/model/final_model,0.9461009174311926,0.942

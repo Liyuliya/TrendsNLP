@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 41,
+    "path": "/kaggle/input/qa-sa-seed-41/qa_sa_seed_41/model/final_model",
+    "sst2_acc": 0.9369266055045872,
+    "imdb_acc": 0.9355
+  },
+  {
+    "seed": 42,
+    "path": "/kaggle/input/qa-sa-seed-42/qa_sa_seed_42/model/final_model",
+    "sst2_acc": 0.9392201834862385,
+    "imdb_acc": 0.9375
+  },
+  {
+    "seed": 43,
+    "path": "/kaggle/input/qa-sa-seed-43/qa_sa_seed_43/model/final_model",
+    "sst2_acc": 0.9415137614678899,
+    "imdb_acc": 0.937
+  }
+]

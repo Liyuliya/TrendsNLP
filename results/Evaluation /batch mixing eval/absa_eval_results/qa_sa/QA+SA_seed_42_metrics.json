@@ -1,0 +1,42 @@
+{
+  "micro": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 135
+  },
+  "macro": {
+    "macro_f1": 0.0,
+    "per_sentiment": {
+      "positive": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "macro_bootstrap": {
+    "mean": 0.0,
+    "std": 0.0,
+    "ci_95_lower": 0.0,
+    "ci_95_upper": 0.0
+  },
+  "em": {
+    "mean": 0.22232,
+    "std": 0.041621508261353884,
+    "ci_95_lower": 0.14,
+    "ci_95_upper": 0.31
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "after_qa": {
+    "eval_accuracy": 0.9380733944954128,
+    "eval_loss": 0.10276059806346893,
+    "eval_runtime": 12.8059,
+    "eval_samples_per_second": 68.094,
+    "eval_steps_per_second": 2.186
+  },
+  "final": {
+    "eval_accuracy": 0.9380733944954128,
+    "eval_loss": 0.10276059806346893,
+    "eval_runtime": 13.1144,
+    "eval_samples_per_second": 66.492,
+    "eval_steps_per_second": 2.135
+  }
+}

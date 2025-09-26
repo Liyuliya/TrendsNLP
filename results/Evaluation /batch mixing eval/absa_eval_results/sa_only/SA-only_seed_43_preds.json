@@ -1,0 +1,1220 @@
+[
+  {
+    "text": "The bread is top notch as well.",
+    "gold": [
+      [
+        "bread",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I have to say they have one of the fastest delivery times in the city.",
+    "gold": [
+      [
+        "delivery times",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Food is always fresh and hot- ready to eat!",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Did I mention that the coffee is OUTSTANDING?",
+    "gold": [
+      [
+        "coffee",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Certainly not the best sushi in New York, however, it is always fresh, and the place is very clean, sterile.",
+    "gold": [
+      [
+        "sushi",
+        "neutral"
+      ],
+      [
+        "place",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I trust the people at Go Sushi, it never disappoints.",
+    "gold": [
+      [
+        "people",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Straight-forward, no surprises, very decent Japanese food.",
+    "gold": [
+      [
+        "japanese food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "BEST spicy tuna roll, great asian salad.",
+    "gold": [
+      [
+        "asian salad",
+        "positive"
+      ],
+      [
+        "spicy tuna roll",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Try the rose roll (not on menu).",
+    "gold": [
+      [
+        "rose roll",
+        "positive"
+      ],
+      [
+        "menu",
+        "neutral"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "I love the drinks, esp lychee martini, and the food is also VERY good.",
+    "gold": [
+      [
+        "drinks",
+        "positive"
+      ],
+      [
+        "lychee martini",
+        "positive"
+      ],
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "In fact, this was not a Nicoise salad and was barely eatable.",
+    "gold": [
+      [
+        "nicoise salad",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",
+    "gold": [
+      [
+        "menu",
+        "positive"
+      ],
+      [
+        "drinks",
+        "neutral"
+      ],
+      [
+        "dessert pizza",
+        "neutral"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Once we sailed, the top-notch food and live entertainment sold us on a unforgettable evening.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "live entertainment",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Our waiter was horrible; so rude and disinterested.",
+    "gold": [
+      [
+        "waiter",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The sangria's - watered down.",
+    "gold": [
+      [
+        "sangria",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "menu - uneventful, small.",
+    "gold": [
+      [
+        "menu",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price.",
+    "gold": [
+      [
+        "sushi",
+        "positive"
+      ],
+      [
+        "portions",
+        "positive"
+      ],
+      [
+        "price",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Great food but the service was dreadful!",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "service",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The portions of the food that came out were mediocre.",
+    "gold": [
+      [
+        "portions of the",
+        "neutral"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "the two waitress's looked like they had been sucking on lemons.",
+    "gold": [
+      [
+        "waitress's",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "From the beginning, we were met by friendly staff memebers, and the convienent parking at Chelsea Piers made it easy for us to get to the boat.",
+    "gold": [
+      [
+        "staff memebers",
+        "positive"
+      ],
+      [
+        "parking",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "We enjoyed ourselves thoroughly and will be going back for the desserts ....",
+    "gold": [
+      [
+        "desserts",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Desserts are almost incredible: my personal favorite is their Tart of the Day.",
+    "gold": [
+      [
+        "desserts",
+        "positive"
+      ],
+      [
+        "tart of the",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I am surprised at the lower reviews because it is definitely better than other places I have tried with higher ratings.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Maybe the secret was that we went on a Sunday night and everything was great.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food was extremely tasty, creatively presented and the wine excellent.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "wine",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "WE ENDED UP IN LITTLE ITALY IN LATE AFTERNOON.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "WE WERE PLEASANTLY SURPRISED WITH OUR CHOICE.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "THE LASAGNA WAS PROBABLY THE BEST I HAVE TASTED.",
+    "gold": [
+      [
+        "lasagna",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Harumi Sushi has the freshest and most delicious array of sushi in NYC.",
+    "gold": [
+      [
+        "array of sushi",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I highly recommend it for not just its superb cuisine, but also for its friendly owners and staff.",
+    "gold": [
+      [
+        "cuisine",
+        "positive"
+      ],
+      [
+        "owners",
+        "positive"
+      ],
+      [
+        "staff",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "If you're craving some serious indian food and desire a cozy ambiance, this is quite and exquisite choice.",
+    "gold": [
+      [
+        "indian food",
+        "positive"
+      ],
+      [
+        "ambiance",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I definitely enjoyed the food as well.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "have always had a great time here.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",
+    "gold": [
+      [
+        "service",
+        "positive"
+      ],
+      [
+        "garden",
+        "positive"
+      ],
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "appetizers",
+        "positive"
+      ],
+      [
+        "entrees",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "You will be very happy with the experience.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food is surprisingly good, and the decor is nice.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "decor",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "How pretentious and inappropriate for MJ Grill to claim that it provides power lunch and dinners!",
+    "gold": [
+      [
+        "lunch",
+        "negative"
+      ],
+      [
+        "dinners",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Two wasted steaks -- what a crime!",
+    "gold": [
+      [
+        "steaks",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The staff should be a bit more friendly.",
+    "gold": [
+      [
+        "staff",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "I absolutely suggest this place.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I think the meatball parm is good.",
+    "gold": [
+      [
+        "meatball parm",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "If you want good tasting, well seasoned latin food eat at Cabana and you can't go wrong.",
+    "gold": [
+      [
+        "latin food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Definitely try the taglierini with truffles - it was incredible.",
+    "gold": [
+      [
+        "taglierini with truffles",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Also, the staff is very attentive and really personable.",
+    "gold": [
+      [
+        "staff",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Overall, this is a great new restaurant that has been consistently good every time I have been.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The gnocchi literally melts in your mouth!",
+    "gold": [
+      [
+        "gnocchi",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.",
+    "gold": [
+      [
+        "staff",
+        "positive"
+      ],
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "portion size",
+        "positive"
+      ],
+      [
+        "portobello/gorgonzola/sausage appetizer",
+        "positive"
+      ],
+      [
+        "lobster risotto",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",
+    "gold": [
+      [
+        "entrees",
+        "neutral"
+      ],
+      [
+        "lasagna",
+        "neutral"
+      ],
+      [
+        "fettuccine alfredo",
+        "neutral"
+      ],
+      [
+        "chicken parmigiana",
+        "neutral"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food is good, the teriyaki I recommend.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "teriyaki",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Meal was very expensive for what you get.",
+    "gold": [
+      [
+        "meal",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Try the Peanut Butter Sorbet and the pizza with soy cheese!",
+    "gold": [
+      [
+        "peanut butter sorbet",
+        "positive"
+      ],
+      [
+        "pizza with soy",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Good food at the right price, what more can you ask for.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "price",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "We love it, and took buses and cabs to get there.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "If you' re in New York, you do not want to miss this place.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food is top notch, the service is attentive, and the atmosphere is great.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "service",
+        "positive"
+      ],
+      [
+        "atmosphere",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I've been coming here on and off for the past five years and I have to say that La Lanterna has never, ever dissapointed me.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "waitstaff",
+        "positive"
+      ],
+      [
+        "atmosphere",
+        "positive"
+      ],
+      [
+        "beer",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "this is still one of my most favorite restaurants in the area the food is inexpensive but very good (kimono shrimp special was excellent) and has a great atmosphere.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "kimono shrimp special",
+        "positive"
+      ],
+      [
+        "atmosphere",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "My husband and I moved to Nolita 6 years ago and for as long as we have lived here, Peasant has been our favorite!",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The whole experience was satisfying.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "However, it was worth the visit.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The menu is interesting and quite reasonably priced.",
+    "gold": [
+      [
+        "menu",
+        "positive"
+      ],
+      [
+        "priced",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food was delicious and clearly fresh ingredients were used.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "ingredients",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "This made it obvious that the food wasn't cooked fresh; it was obviously made before hand and then reheated.",
+    "gold": [
+      [
+        "food",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Appetizer are excellent here; you can make a great (and inexpensive) meal out of them.",
+    "gold": [
+      [
+        "appetizer",
+        "positive"
+      ],
+      [
+        "meal",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The spicy mussels are a highlight.",
+    "gold": [
+      [
+        "spicy mussels",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Also get the Onion Rings -- best we've ever had.",
+    "gold": [
+      [
+        "onion rings",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Would not return for the amount we paid.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "However, being foodies, we were utterly disappointed with the food.",
+    "gold": [
+      [
+        "food",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "Huge portions, great and attentive service, and pretty good prices.",
+    "gold": [
+      [
+        "portions",
+        "positive"
+      ],
+      [
+        "service",
+        "positive"
+      ],
+      [
+        "prices",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I was highly disappointed by their service and food.",
+    "gold": [
+      [
+        "service",
+        "negative"
+      ],
+      [
+        "food",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "I complained to the waiter and then to the manager, but the intensity of rudeness from them just went up.",
+    "gold": [
+      [
+        "waiter",
+        "negative"
+      ],
+      [
+        "manager",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The food is great and the milkshakes are even better!",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "milkshakes",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Stay away if you're claustrophobic",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "If you're in the 'hood, definitely stop in.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "the mushroom barley soup is amazing.",
+    "gold": [
+      [
+        "mushroom barley soup",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "On the recommendation of a friend, I checked out Arezzo with my wife.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I'm glad I did as the food was very good and the staff was friendly, courteous and efficient.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ],
+      [
+        "staff",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Their duck here is also absolutely delicious.",
+    "gold": [
+      [
+        "duck",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "This is definitely one of the places that I have continued to come back to over the years.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "While it was large and a bit noisy, the drinks were fantastic, and the food was superb.",
+    "gold": [
+      [
+        "drinks",
+        "positive"
+      ],
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "One caveat: Some of the curried casseroles can be a trifle harsh.",
+    "gold": [
+      [
+        "curried casseroles",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "I wasn't impressed and it wasn't SPICEY????",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The food was almost always EXCELLENT.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I was pleasently surprised at the taste.",
+    "gold": [
+      [
+        "taste",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "A nice space, as long as it doesn't get too crowded and a singleminded devotion to its chosen cuisine make Mare a great choice for seafood lovers.",
+    "gold": [
+      [
+        "seafood",
+        "positive"
+      ],
+      [
+        "space",
+        "neutral"
+      ],
+      [
+        "cuisine",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "I never had an orange donut before so I gave it a shot.",
+    "gold": [
+      [
+        "orange donut",
+        "neutral"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "they really provide a relaxing, laid-back atmosphere.",
+    "gold": [
+      [
+        "atmosphere",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "This particular location certainly uses substandard meats.",
+    "gold": [
+      [
+        "meats",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "I stumbled upon this resteraunt on my way home from the subway.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The Management was less than accomodating.",
+    "gold": [
+      [
+        "management",
+        "negative"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "negative"
+  },
+  {
+    "text": "The ambience is also more laid-back and relaxed.",
+    "gold": [
+      [
+        "ambience",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "the teas are great and all the sweets are homemade.",
+    "gold": [
+      [
+        "teas",
+        "positive"
+      ],
+      [
+        "sweets",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "mojitos and the service are the best part in there",
+    "gold": [
+      [
+        "mojitos",
+        "positive"
+      ],
+      [
+        "service",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",
+    "gold": [
+      [
+        "sandwiches",
+        "positive"
+      ],
+      [
+        "burgers",
+        "positive"
+      ],
+      [
+        "salads",
+        "positive"
+      ],
+      [
+        "lemon-dressed cobb",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "this restaurant is absolutely beautiful.",
+    "gold": [],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The design is very intimate and romantic.",
+    "gold": [
+      [
+        "design",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The food was wonderful and imaginative.",
+    "gold": [
+      [
+        "food",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  },
+  {
+    "text": "The staff is very sharp and they look good too.",
+    "gold": [
+      [
+        "staff",
+        "positive"
+      ]
+    ],
+    "predicted": [],
+    "raw_output": "positive"
+  }
+]

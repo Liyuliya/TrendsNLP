@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 41,
+    "path": "/kaggle/input/seq-qa-sa-seed41/seq_resume_smooth_seed_41/checkpoints/checkpoint-9034",
+    "sst2_acc": 0.9334862385321101,
+    "imdb_acc": 0.9385
+  },
+  {
+    "seed": 42,
+    "path": "/kaggle/input/seq-qa-sa-seed42/seq_resume_smooth_seed_42/checkpoints/checkpoint-9034",
+    "sst2_acc": 0.9380733944954128,
+    "imdb_acc": 0.937
+  },
+  {
+    "seed": 43,
+    "path": "/kaggle/input/seq-qa-sa-seed43/seq_resume_smooth_seed_43/checkpoints/checkpoint-9034",
+    "sst2_acc": 0.9380733944954128,
+    "imdb_acc": 0.9395
+  }
+]

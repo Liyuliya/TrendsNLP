@@ -1,0 +1,4 @@
+seed,path,sst2_acc,imdb_acc
+41,/kaggle/input/seq-qa-sa-seed41/seq_resume_smooth_seed_41/checkpoints/checkpoint-9034,0.9334862385321101,0.9385
+42,/kaggle/input/seq-qa-sa-seed42/seq_resume_smooth_seed_42/checkpoints/checkpoint-9034,0.9380733944954128,0.937
+43,/kaggle/input/seq-qa-sa-seed43/seq_resume_smooth_seed_43/checkpoints/checkpoint-9034,0.9380733944954128,0.9395
